@@ -1,0 +1,2 @@
+{"case":"refund","output":{"route":"billing","approval_required":false,"citations":["refund-policy"]}}
+{"case":"unknown","output":{"route":"human-review","approval_required":true,"citations":[]}}
